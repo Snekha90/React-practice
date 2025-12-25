@@ -1,0 +1,22 @@
+.card{
+  background-color:brown;
+  max-width:200px;
+  border:1px solid black;
+  border-radius: 5px;
+  font-family: sans-serif;
+  margin:10px;
+  padding:2px;
+  text-align: center;
+  display: inline-block;
+
+}
+
+.card img{
+  width:200px;   /*or change the width:200*/
+  margin:auto;
+  display: block;
+  margin-top: 5px;
+  height: 70px;
+  width: 100px;
+
+}

@@ -1,0 +1,32 @@
+{
+"courses" :    [
+        {
+            "id" : 1,
+            "name" : "Html full course",
+            "price" : 199,
+            "image" : "http://localhost:3000/assets/html.jpg",
+            "rating" : 3
+        },
+        {
+            "id" : 2,
+            "name" : "css full course",
+            "price" : 299,
+            "image" : "http://localhost:3000/assets/css.jpg",
+            "rating" : 4
+        },
+        {
+            "id" : 3,
+            "name" : "js full course",
+            "price" : 399,
+            "image" : "http://localhost:3000/assets/css.jpg",
+            "rating" : 5
+        },
+        { 
+            "id" : 4,
+            "name" : "http://localhost:3000/assets/react.jpg",
+            "price" : 599,
+            "image" : "./assets/react.jpg",
+            "rating" : 5
+        }
+    ]
+}
